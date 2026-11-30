@@ -1,0 +1,84 @@
+
+/* Basic Styling */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+/* Header */
+header {
+    background-color: #17365d;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2 {
+    margin: 0;
+}
+
+/* Navigation Menu */
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+nav ul li {
+    position: relative;
+}
+
+nav ul li a {
+    display: block;
+    padding: 15px;
+    color: white;
+    text-decoration: none;
+}
+
+/* Hover Effect */
+nav ul li a:hover {
+    background-color: #28558a;
+}
+
+/* Dropdown Menu */
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #17365d;
+    min-width: 200px;
+    z-index: 1;
+}
+
+/* Show Dropdown on Hover */
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+/* Arrange Dropdown Items Vertically */
+.dropdown-menu li {
+    display: block;
+}
+
+.dropdown-menu li a {
+    padding: 12px 15px;
+}
+
+/* Main Content */
+main {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+main h1 {
+    color: #17365d;
+}
+
+main p {
+    color: #555555;
+}
