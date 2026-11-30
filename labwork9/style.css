@@ -1,0 +1,90 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3f4f6;
+    text-align: center;
+    padding: 40px;
+}
+
+h1 {
+    color: #333333;
+}
+
+p {
+    color: #666666;
+    margin-bottom: 30px;
+}
+
+.button-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+button {
+    padding: 12px 24px;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Primary Button */
+.primary {
+    background-color: #5b4bdb;
+    color: white;
+}
+
+/* Success Button */
+.success {
+    background-color: #198754;
+    color: white;
+}
+
+/* Delete Button */
+.danger {
+    background-color: #dc3545;
+    color: white;
+}
+
+/* Outline Button */
+.outline {
+    background-color: transparent;
+    color: #5b4bdb;
+    border: 2px solid #5b4bdb;
+}
+
+/* Warning Button */
+.warning {
+    background-color: #ffc107;
+    color: #222222;
+}
+
+/* Dark Button */
+.dark {
+    background-color: #212529;
+    color: white;
+}
+
+/* Rounded Button */
+.rounded {
+    background-color: #0d6efd;
+    color: white;
+    border-radius: 25px;
+}
+
+/* Gradient Button */
+.gradient {
+    background: linear-gradient(
+        45deg, #ff6b6b, #845ec2
+    );
+    color: white;
+    border-radius: 8px;
+}
+
+/* Hover Effects */
+button:hover {
+    transform: scale(1.05);
+    opacity: 0.85;
+}
